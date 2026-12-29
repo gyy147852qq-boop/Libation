@@ -707,8 +707,8 @@
 			// locateAudiobooksToolStripMenuItem
 			// 
 			this.locateAudiobooksToolStripMenuItem.Name = "locateAudiobooksToolStripMenuItem";
-			this.locateAudiobooksToolStripMenuItem.Size = new System.Drawing.Size(247, 22);
-			this.locateAudiobooksToolStripMenuItem.Text = "L&ocate Audiobooks";
+			this.locateAudiobooksToolStripMenuItem.Size = new System.Drawing.Size(320, 22);
+			this.locateAudiobooksToolStripMenuItem.Text = "&Import Previously Liberated Audiobooks";
 			this.locateAudiobooksToolStripMenuItem.Click += new System.EventHandler(this.locateAudiobooksToolStripMenuItem_Click);
 			// 
 			// openTrashBinToolStripMenuItem

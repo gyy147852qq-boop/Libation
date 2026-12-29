@@ -1610,10 +1610,10 @@ To not download: change to Downloaded</value>
     <comment>{0} = _viewModel.FoundAsinCount</comment>
   </data>
   <data name="LocateAudiobooksDialog_LocateAudiobooks" xml:space="preserve">
-    <value>Locate Audiobooks</value>
+    <value>Import Previously Liberated Audiobooks</value>
   </data>
   <data name="LocateAudiobooksDialog_SelectTheFolderToSearchFor" xml:space="preserve">
-    <value>Select the folder to search for audiobooks</value>
+    <value>Select the folder to search for previously liberated audiobooks</value>
   </data>
   <data name="LoginExternalDialog_AudibleLoginExternal" xml:space="preserve">
     <value>Audible Login External</value>
@@ -1776,10 +1776,10 @@ Copy the current url from your browser&apos;s address bar and paste it here: </v
     <value>Library Size Change Error</value>
   </data>
   <data name="MainVM_LocateAudiobooks" xml:space="preserve">
-    <value>Locate Audiobooks...</value>
+    <value>Import Previously Liberated Audiobooks...</value>
   </data>
   <data name="MainVM_LocatePreviouslyLiberatedAudiobookFiles" xml:space="preserve">
-    <value>Locate Previously-Liberated Audiobook Files</value>
+    <value>Import Previously Liberated Audiobooks</value>
   </data>
   <data name="MainVM_NoAccountsYetAddAccount" xml:space="preserve">
     <value>No accounts yet. Add Account...</value>
@@ -1969,7 +1969,7 @@ Please move or delete the account settings file &apos;{0}&apos;
     <value>_Liberate</value>
   </data>
   <data name="MainWindow_LocateAudiobooks" xml:space="preserve">
-    <value>L_ocate Audiobooks...</value>
+    <value>_Import Previously Liberated Audiobooks...</value>
   </data>
   <data name="MainWindow_NoAccountsYetAddAccount" xml:space="preserve">
     <value>No accounts yet. A_dd Account...</value>

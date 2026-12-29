@@ -15,7 +15,7 @@ Libation tracks whether each book in your library has been **Downloaded** or is 
 Libation does **not** store rigid per-book paths inside its main library database. Instead, it finds existing audio and PDF files by looking for each title's **ASIN** (`<id>`) in the folder or file path (see [Naming Templates](/docs/features/naming-templates)).
 
 - Libation automatically watches your configured **Settings > Books** folder.
-- **Import > Locate Audiobooks...** also records discovered file paths in Libation's `FilePathCache`, so Libation can still find files stored in another folder.
+- **Import > Import Previously Liberated Audiobooks...** also records discovered file paths in Libation's `FilePathCache`, so Libation can still find files stored in another folder.
 
 Because lookup relies on the ASIN in the path, keep `<id>` in your folder or file naming template if you want Libation to match files back up after moving or scanning them.
 
@@ -43,7 +43,7 @@ Choose the option that matches your situation:
   - Adding `-f` (`--force`) tells Libation to skip checking disk and unconditionally apply the requested status (only one of `-d` or `-p` may be used with `-f`), making it the CLI equivalent of a manual status override.
 
 ### 2. Files are in a different folder
-- **GUI:** **Import > Locate Audiobooks...** opens a folder picker, scans that directory recursively for audiobook files with matching ASINs, adds their paths to Libation's `FilePathCache`, and marks any matching books in your database as **Downloaded**.
+- **GUI:** **Import > Import Previously Liberated Audiobooks...** opens a folder picker and scans that directory recursively for `.m4b` and `.mp3` files whose embedded Audible ASIN metadata matches a book in your database. It adds their paths to Libation's `FilePathCache` and marks matching books as **Downloaded**. The filename or folder does not need to contain the ASIN for this scan.
   - This is especially useful when you moved older books to a second drive (`E:\Archive`) while keeping new downloads on `C:\Books`, and want Libation to find them for **Convert to MP3** or **Scan for Better Quality Audiobooks**.
 
 ### 3. Files were renamed without ASINs or moved offline

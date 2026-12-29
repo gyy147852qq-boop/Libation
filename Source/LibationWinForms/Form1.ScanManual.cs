@@ -132,7 +132,7 @@ public partial class Form1
 		var result = MessageBox.Show(
 			this,
 			Configuration.GetHelpText(nameof(LocateAudiobooksDialog)),
-			"Locate Previously-Liberated Audiobook Files",
+			"Import Previously Liberated Audiobooks",
 			MessageBoxButtons.OKCancel,
 			MessageBoxIcon.Information,
 			MessageBoxDefaultButton.Button1);

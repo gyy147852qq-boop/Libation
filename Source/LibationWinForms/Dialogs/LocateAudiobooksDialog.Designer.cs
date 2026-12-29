@@ -116,7 +116,7 @@
 			Controls.Add(label1);
 			FormBorderStyle = System.Windows.Forms.FormBorderStyle.SizableToolWindow;
 			Name = "LocateAudiobooksDialog";
-			Text = "Locate Audiobooks";
+			Text = "Import Previously Liberated Audiobooks";
 			FormClosing += LocateAudiobooks_FormClosing;
 			Shown += LocateAudiobooks_Shown;
 			((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
